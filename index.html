@@ -3,12 +3,12 @@
 *{box-sizing:border-box}body{margin:0;font:14px system-ui,"Microsoft JhengHei",sans-serif;color:#193544;height:100dvh;display:flex;flex-direction:column;background:#e8eef1;overflow:hidden}header,nav,.row,footer{display:flex;gap:7px;align-items:center}header{padding:11px 16px;background:#132e3a;color:white}header b{font-size:17px;letter-spacing:1px}header i{color:#64e3c4;font:700 18px monospace}button,input,select{border:1px solid #d1dee3;border-radius:8px;padding:9px 11px;background:white;color:inherit;font:inherit;min-width:0;white-space:nowrap}button{cursor:pointer;font-weight:600;touch-action:manipulation}button:hover{filter:brightness(.94)}button:active{transform:scale(.96)}header button{color:white;background:#284652;border-color:#46606a}button.sel,.primary{background:#08776c;border-color:#08776c;color:white}nav{padding:9px 13px;overflow:auto;background:white;flex-shrink:0;scrollbar-width:none}main{flex:1;position:relative;overflow:hidden}canvas{width:100%;height:100%;touch-action:none;display:block}#hint,#tools,#pad,#spot,#tag{position:absolute}#hint{pointer-events:none;left:50%;top:12px;transform:translateX(-50%);background:#112f3ee8;color:white;padding:8px 13px;border-radius:12px;width:max-content;max-width:94%;font-size:13px;text-align:center}#tools{right:12px;bottom:15px;display:grid;gap:5px}#tools button{font-size:18px;width:44px;padding:8px;box-shadow:0 2px 5px #16313d14}#pad{bottom:16px;left:12px;display:grid;grid-template-columns:repeat(3,47px);gap:4px;user-select:none;touch-action:none}#pad button{background:#133444d9;color:white;font-size:21px;touch-action:none;height:48px;border-color:#ffffff55}#spot{left:12px;bottom:126px;background:#fffef5ed}#tag{bottom:12px;left:12px;pointer-events:none;font-size:12px;background:#fffef5df;padding:6px;border-radius:5px}footer{padding:8px 14px;background:#fff;font-size:12px;justify-content:space-between;min-height:36px}
 aside{background:white;width:312px;position:absolute;z-index:2;top:12px;left:12px;border-radius:14px;padding:15px;max-height:calc(100% - 24px);overflow:auto;box-shadow:0 8px 30px #142a3b21}h3{margin:0;font-size:16px}p{line-height:1.6;margin:9px 0;color:#486170;font-size:13px}.row>*{flex:1}.row{margin-top:8px}.spread{margin-left:auto}label{display:block;color:#526875;font-size:12px;margin:6px 0;min-width:0}input,select{font-size:15px;width:100%;margin-top:4px;color:#132e3a}#spot{width:auto}#list{max-height:30vh;overflow:auto}#list button{width:100%;text-align:left;margin:3px 0;overflow:hidden;text-overflow:ellipsis}.bad{color:#b53820}.cap{font-size:11px;letter-spacing:1px;color:#91aeb6}hr{border:0;border-top:1px solid #e5edef}button:disabled{opacity:.42}#close{flex:0;padding:4px 9px}.row:first-child{margin:0}[hidden]{display:none!important}#notice{position:absolute;bottom:23px;left:50%;transform:translateX(-50%);background:#853818;color:white;padding:10px;max-width:85%;width:max-content;border-radius:9px;pointer-events:none;z-index:5}
 @media(max-width:700px){header{padding:8px;gap:5px}header b{font-size:15px}.cap{display:none}nav{padding:7px;gap:4px}button{padding:9px 8px;font-size:13px}aside{top:auto;bottom:6px;left:6px;width:calc(100% - 12px);max-height:49%;padding:11px}input,select{padding:7px}footer{padding:7px;font-size:11px}#hint{font-size:12px}#tools{right:7px}#tag{left:6px}nav button{flex:1}}@media(max-height:500px){aside{width:280px;top:4px;max-height:96%}footer{display:none}}
-@media(max-width:424px){header i{display:none}header button{padding:8px 6px}header b{font-size:13px}}@media(max-width:350px){header b{display:none}}#review{background:#ffce79;color:#153340;border:0}.metrics{display:grid;grid-template-columns:1fr 1fr;gap:6px;margin:12px 0}.metrics div{background:#eaf4f4;padding:9px;border-radius:7px;font-size:12px;color:#356163}.metrics strong{display:block;font-size:21px;color:#103c45}.diff{text-align:left;width:100%;margin-top:5px;white-space:normal;overflow-wrap:anywhere}.diff em{color:#bb4827} .diff small{color:#53727b}@media(max-width:680px){header{flex-wrap:wrap;justify-content:space-between}header b{display:block;width:100%;font-size:16px}header i{display:none}header button{flex:1;padding:7px 4px}header .spread{margin:0}}@media(min-width:681px) and (max-width:910px){.cap{display:none}}header #power{background:white;color:#183447;border:0;border-bottom:3px solid #176bd6;box-shadow:inset 0 3px #df3546}@media(max-width:370px){header button{font-size:12px;padding:7px 2px}}@media(min-width:681px) and (max-width:760px){header button{padding:8px 5px}} #exit14{background:#f8cd87;color:#1d3442}#box14{width:min(460px,96vw);border:0;border-radius:15px;padding:10px;background:#17333e;color:white}#box14::backdrop{background:#08131ad6}#movie14{width:100%;height:70dvh;object-fit:contain;background:#091a20}#box14 button{color:#17333e}button[id^="s14"]{flex:0 0 70px;color:#137567} @media(max-width:1010px){.cap{display:none}}@media(max-width:805px){header{flex-wrap:wrap;gap:4px}header i{display:none}header b{display:block;width:100%}header button{padding:8px 3px;font-size:13px;flex:auto}header .spread{margin:0}}@media(max-width:370px){header button{font-size:11px}} </style>
-<body><header><i>RD</i><b>旭翔產線移置一廠評估版</b><span class="cap">PLANT 01　/　V1.5</span><button class="spread" id="exit14">外側影片</button><button id="power">電箱</button><button id="review">評估</button><button id="sitephoto" style="background:#72ebcd;color:#113d43">現場</button><button id="undo">復原</button><button id="files">檔案</button><button id="help">操作</button></header>
+@media(max-width:424px){header i{display:none}header button{padding:8px 6px}header b{font-size:13px}}@media(max-width:350px){header b{display:none}}#review{background:#ffce79;color:#153340;border:0}.metrics{display:grid;grid-template-columns:1fr 1fr;gap:6px;margin:12px 0}.metrics div{background:#eaf4f4;padding:9px;border-radius:7px;font-size:12px;color:#356163}.metrics strong{display:block;font-size:21px;color:#103c45}.diff{text-align:left;width:100%;margin-top:5px;white-space:normal;overflow-wrap:anywhere}.diff em{color:#bb4827} .diff small{color:#53727b}@media(max-width:680px){header{flex-wrap:wrap;justify-content:space-between}header b{display:block;width:100%;font-size:16px}header i{display:none}header button{flex:1;padding:7px 4px}header .spread{margin:0}}@media(min-width:681px) and (max-width:910px){.cap{display:none}}header #power{background:white;color:#183447;border:0;border-bottom:3px solid #176bd6;box-shadow:inset 0 3px #df3546}@media(max-width:370px){header button{font-size:12px;padding:7px 2px}}@media(min-width:681px) and (max-width:760px){header button{padding:8px 5px}} #exit14{background:#f8cd87;color:#1d3442}#box14{width:min(460px,96vw);border:0;border-radius:15px;padding:10px;background:#17333e;color:white}#box14::backdrop{background:#08131ad6}#movie14{width:100%;height:70dvh;object-fit:contain;background:#091a20}#box14 button{color:#17333e}button[id^="s14"]{flex:0 0 70px;color:#137567} @media(max-width:1010px){.cap{display:none}}@media(max-width:805px){header{flex-wrap:wrap;gap:4px}header i{display:none}header b{display:block;width:100%}header button{padding:8px 3px;font-size:13px;flex:auto}header .spread{margin:0}}@media(max-width:370px){header button{font-size:11px}} #scenes16{display:flex;gap:4px;padding:3px 8px 6px;background:#fff;flex-shrink:0}#scenes16 button{flex:1;line-height:1.4;padding:5px 1px;font-size:13px;background:#f2f6f8;color:#40576a}#scenes16 .selected16{color:white;background:#125964;border-color:#125964}#tools #pan16{font-size:13px;width:auto;padding:4px;min-width:42px}#tools #pan16.sel{background:#097967;color:white}@media(max-width:440px){#scenes16 button{font-size:clamp(10px,3vw,12px)}#scenes16{padding:2px 4px 4px}#hint{font-size:11px;padding:5px 8px}}@media(max-height:520px){#scenes16 button{font-size:11px;padding:1px}#scenes16 br{display:none}#scenes16 button{white-space:normal}#scenes16{padding:1px}#tools{gap:2px}} #tools #walls17{font-size:13px;width:auto;padding:9px 5px;color:#fff;background:#145868}#tools #walls17[hidden]{display:none}</style>
+<body><header><i>RD</i><b>旭翔產線移置一廠評估版</b><span class="cap">PLANT 01　/　V1.7</span><button class="spread" id="exit14">外側影片</button><button id="power">電箱</button><button id="review">評估</button><button id="sitephoto" style="background:#72ebcd;color:#113d43">現場</button><button id="undo">復原</button><button id="files">檔案</button><button id="help">操作</button></header>
 <nav><button id="orbit">3D 總覽</button><button id="plan">平面</button><button id="walk">走動</button><button id="add">＋機台</button><button id="line">管線</button><button id="items">清單</button></nav>
-<main><canvas id="screen"></canvas><div id="hint"></div><div id="tag">每格 60 × 60 cm</div>
-<div id="tools"><button id="plus">＋</button><button id="minus">−</button><button id="fit" title="重置視角">⌂</button></div>
-<select id="spot" hidden><option value="0">走動位置</option><option value="62">貨梯</option><option value="63">抽風口</option><option value="18">示範機位</option><option value="8">主走道</option><option value="15">棧板區</option><option value="16">包材架</option><option value="17">作業區</option><option value="6">彩板推車</option><option value="9">長廊</option><option value="14">隔間內</option></select>
+<div id="scenes16"><button id="s161">一 · 2026.12.23<br>物料堆放情況</button><button id="s162">二 · 清空對照<br>移除物料架子機台</button><button id="s163">三 · 旭翔馬達產線<br>清空待配置</button></div><main><canvas id="screen"></canvas><div id="hint"></div><div id="tag">每格 60 × 60 cm</div>
+<div id="tools"><button id="walls17" title="切換完整牆面與近側剖視">剖視</button><button id="pan16">平移</button><button id="plus">＋</button><button id="minus">−</button><button id="fit" title="重置視角">⌂</button></div>
+<select id="spot" hidden><option value="0">走動位置</option><option value="64">無塵室物料貨梯</option><option value="65">AOI 更衣室</option><option value="62">貨梯</option><option value="63">抽風口</option><option value="18">示範機位</option><option value="8">主走道</option><option value="15">棧板區</option><option value="16">包材架</option><option value="17">作業區</option><option value="6">彩板推車</option><option value="9">長廊</option><option value="14">隔間內</option></select>
 <div id="pad" hidden><span></span><button data-key="w">↑</button><span></span><button data-key="a">←</button><button data-key="s">↓</button><button data-key="d">→</button></div>
 <div id="bar" hidden style="position:absolute;bottom:8px;left:50%;transform:translateX(-50%);background:white;padding:6px;border-radius:10px;white-space:nowrap"><input type="number" id="level" style="width:66px"> cm <button id="rise">升降</button> <button id="finish" class="primary">完成</button> <button id="abort">取消</button></div><aside hidden id="panel"><div class="row"><h3 id="title"></h3><button id="close">✕</button></div><div id="form"></div></aside><div id="notice" hidden></div></main>
 <footer><span id="stat"></span><span id="save"></span></footer><input id="load" hidden type="file" accept=".json"><input hidden type="file" id="stl" accept=".stl">
@@ -16,6 +16,7 @@ aside{background:white;width:312px;position:absolute;z-index:2;top:12px;left:12p
 'use strict';
 let gid=0,groups=[''],hits,pick=0
 function group(name){gid=name?groups.push(name)-1:0}
+const loose16=new Set();let looseStart16;
 
 let highlight=true,cut=false;
 let boxes=[],iv=0xf5f0df,steel=0xb0bec5,ink=0x273038,white=0xfffcf5,card=0xbd8c58,blue=0x394e88,yellow=0xeab525
@@ -32,13 +33,16 @@ let curtainStart=boxes.length,opened=false;for(let i=0;i<76;i++){
 let x=-4.95+i*.13,g=(x< -1.2?-1:1)*Math.max(0,1-Math.abs(x+1.2)/2.6)
 for(let j=0;j<8;j++){let f=Math.max(0,1-j/5);b(x+g*.41*f,9.74+.09*Math.sin(i*.74)-.15*f,j*.56,.148,.095,.565,i%2?0x87c7e0:0xfdf9ef)}}
 let curtainEnd=boxes.length;b(-.06,9.75,4.48,10,.07,.07,steel)
+looseStart16=boxes.length;
 b(4.5,9.13,.01,1,1.04,1.46,ink);b(4.44,8.59,.67,.03,.06,.25,iv)
 for(let i=0;i<4;i++)b(1.175+i*.22,7.95,.02,.17,.85,.016,0xa79c8d)
+for(let box16 of boxes.slice(looseStart16))loose16.add(box16)
 function shelf(x,y,w,d,H,levels){
 for(let i of [-1,1])for(let j of [-1,1]){
 let X=x+i*(w-.055)/2,Y=y+j*(d-.055)/2;b(X,Y,0,.062,.062,H,iv)
 for(let k=.16;k<H;k+=.13)b(X-.033,Y,k,.008,.024,.052,0x90897b)}
 for(let z of levels)b(x,y,z-.063,w,d,.063,iv)}
+looseStart16=boxes.length;
 shelf(2,7.65,2,.7,3.51,[.16,1.21,2.24,3.48])
 for(let j=0;j<3;j++)shelf(1.49,1.22+j*2.42,.97,2.41,3.92,[.17,1.61,3.04,3.91])
 function tub(x,y,z){cyl(x,y,z,.185,.32,0x272524);cyl(x,y,z+.298,.198,.04,0x484747);b(x,y-.183,z+.1,.17,.027,.116,white);b(x-.181,y,z+.1,.024,.17,.116,iv)}
@@ -51,6 +55,7 @@ for(let y of [1,1.86,5.75,6.61])pack(1.47,y,3.04,.82,.82,.52,y>6?white:card)
 let colors=[0x294477,0xc7403c,0xf6f1dd,0x3d9170,0xf7c643,0x9fd5da]
 function pads(x,y,z,w,d,n){for(let i=0;i<n;i++)b(x+.027*Math.sin(i*4),y,z+i*.033,w,d,.032,colors[i%6]);b(x,y,z+.033*n,w*.72,d*.7,.013,0xbcdfde)}
 for(let y of [1.3,3.7])pads(1.41,y,1.61,1.14,1.81,y<2?2:5)
+for(let box16 of boxes.slice(looseStart16))loose16.add(box16)
 function cart(x,y,w,d,h){for(let i of [-1,1])for(let j of [-1,1]){let u=x+i*(w/2-.045),v=y+j*(d/2-.045);b(u,v,.095,.036,.036,h-.04,steel);b(u,v,.015,.094,.149,.136,ink)}
 for(let z of [.25,h]){for(let i=0;i<=18;i++)b(x-w/2+i*w/18,y,z,.014,d,.018,steel);for(let i of [-1,0,1])b(x,y+i*d/2,z-.03,w,.021,.046,steel)}}
 for(let y of [2.77,5.12])for(let x of [-3.99,-2.25]){group("彩板推車");cart(x,y,1.7,2.28,1.51);for(let j of [-.56,.56])pads(x,y+j,1.54,1.7,1.09,4+Math.round(y+j)%5);b(x,y,.29,1.6,2.2,.08,card)}
@@ -70,7 +75,9 @@ for(let s of [-1,1]){b(x+s*.46,y,z+.098,.08,.915,.005,iv);b(x,y+s*.41,z,1,.064,.
 b(x,y,.21+n*.105,.31,.082,.007,white)}
 group("");b(-6.52,10.08,0,1.15,.68,4.48,iv);b(-6.55,9.728,2.7,.56,.024,.25,0xd1e3de)
 b(-7.02,14.2,0,.14,7.68,4.48,0xdad7ce)
+looseStart16=boxes.length;
 for(let y of [11.55,13.62]){b(-7.23,y,0,.22,2,2.05,0x202126);for(let i=0;i<9;i++)b(-7.35,y-.89+i*.22,.05,.05,.042,1.9,ink)}
+for(let box16 of boxes.slice(looseStart16))loose16.add(box16)
 for(let [x,y,n] of [[-8.51,9.02,10],[-10.91,9.83,9],[-13.24,9.93,8]]){
 group("紙箱棧板");pallet(x,y,2.23,2.16,true)
 for(let i=-1;i<=1;i++)for(let j=0;j<2;j++){
@@ -135,6 +142,7 @@ b(-5.5,18,1.45,1.22,.23,1.59,0x305668)
 b(-6.09,18,1.13,.23,.32,.07,ink)
 b(-5.5,17.7,.012,1.78,.49,.018,0x418a86)
 const endChamber=boxes.length
+looseStart16=boxes.length;
 for(let x of [-3.44,-2.63,-1.82,-1.01]){
 for(let j=0;j<2;j++)cyl(x,15.51+j*.81,.01,.39,j?2.09:1.7,white)}
 for(let k=0;k<11;k++)b(-2.22,17.35,.02+k*.123,3.25,1.13,.115,iv)
@@ -146,11 +154,14 @@ for(let k=0;k<10;k++)b(4.56,16.68,.22+k*.084,1.82,1.84,.08,k<5?card:iv)
 for(let j=0;j<6;j++)b(4.66,16.53,1.07+j*.075,1,.93,.067,j%2?white:blue)
 for(let x of [6.6,8.64,10.68])for(let j of [-.48,.48])pack(x,16.7+j,.22,1.78,.92,x===7.12?1.12:.72)
 for(let x of [12.72,14.76])for(let i=0;i<6;i++)b(x,16.66,.216+i*.072,1.88,1.77,.066,x===12.72?iv:card)
+for(let box16 of boxes.slice(looseStart16))loose16.add(box16)
 const across=boxes.length;b(7.56,10.55,0,2.64,1.12,3.69,0xede9c9)
 b(7.08,11.14,.01,1.46,.08,3.34,steel);b(7.08,11.204,.94,1.26,.055,2.19,0x506365)
+looseStart16=boxes.length;
 for(let i=0;i<5;i++)pack(5.62+i*.38,12.22,.016,.346,.5,2.34+.15*(i%3))
 b(9.37,11.24,0,1.17,.91,3.04,iv);b(8.51,11.95,.03,1.35,.83,1.36,0xb3b595);pack(8.54,11.95,1.41,.8,.63,.58)
 cyl(9.48,12.06,0,.33,.93,0xc53729);cyl(8.93,12.65,.01,.08,.81,ink);cyl(8.93,12.65,.82,.4,.13,ink);b(8.93,12.29,1.06,.63,.09,.76,ink)
+for(let box16 of boxes.slice(looseStart16))loose16.add(box16)
 
 for(let n=across;n<boxes.length;n++){boxes[n][0]+=1.32;boxes[n][3]+=1.32}
 function layers(x,y,z,w,d,n,c,h=.061){for(let i=0;i<n;i++)b(x+.009*Math.sin(i),y,z+i*h,w,d,h-.005,i%2?c:c-0x101010)}
@@ -206,7 +217,9 @@ group("");b(-14,-7.78,.55,1.18,.32,1.97,red);b(-14,-7.6,.63,1.04,.055,1.23,0x9e2
 for(let k=0;k<3;k++)b(-14,-7.565,1.42+k*.101,.65,.018,.044,iv)
 for(let x of [-14.37,-13.7])cyl(x,-7.59,2.17,.066,.11,x< -14?white:ink)
 for(let x of [-13.56,-14.33])cyl(x,-7.8,2.52,.05,2,x< -14?steel:red)
+looseStart16=boxes.length;
 for(let i=0;i<3;i++){let x=-15.79+.46*i;layers(x,-7.13,0,.44,.78,8-2*i,jet,.17);for(let k=0;k<8-2*i;k++)b(x,-6.734,.05+.17*k,.25,.02,.067,iv)}
+for(let box16 of boxes.slice(looseStart16))loose16.add(box16)
 for(let z of [1.71,2.87])b(-17.74,.08,z,.083,2.48,.08,steel)
 for(let i=0;i<6;i++){let y=-.96+i*.41;b(-17.68,y,1.5,.058,.052,1.66,chrome)
 for(let z of [1.83,2.45]){b(-17.58,y,z,.24,.09,.092,ink);b(-17.48,y,z-.08,.04,.18,.191,steel);b(-17.45,y,z-.064,.024,.14,.153,white);b(-17.43,y,z,.014,.07,.02,ink)}}
@@ -216,10 +229,12 @@ b(x+i*(w/2-.1),y,.41,.043,d-.14,.06,steel)}b(x,y,.41,w-.16,.046,.06,steel)}
 group("工作桌");table(-16.65,1.12,1.71,3.2,1.55,jet);layers(-16.52,.76,1.55,1.32,2.05,6,card,.032);b(-16.51,.76,1.75,1.35,2,.02,iv);b(-16.5,.34,1.78,1.23,1.11,.01,0xb8dfd0)
 group("黑色框架");for(let x of [-10.58,-8.31]){b(x,-7.03,.01,.069,.069,3.16,jet);b(x,-6.96,0,.092,1.35,.069,jet)}
 for(let z of [.27,1,3.11])b(-9.445,-7.03,z,2.36,.083,.069,jet)
+looseStart16=boxes.length;
 group("");b(-5.84,-7.46,.01,2.45,.95,2.94,0xe0d6bc)
 for(let i=0;i<4;i++){let z=.17+i*.64;b(-6.56,-6.97,z,.78,.044,.57,i>1?ink:iv);b(-6.56,-6.92,z+.25,.22,.08,.07,ink)}
 b(-5.05,-6.76,0,1.13,.42,1.56,ink)
 for(let i=0;i<6;i++)b(-5.05,-6.54,.23+i*.218,.95,.04,.069,chrome)
+for(let box16 of boxes.slice(looseStart16))loose16.add(box16)
 let green=0x175443
 group("滾輪機");b(-6.34,-5.48,.01,1.95,1.37,.16,jet);b(-6.34,-5.48,.17,1.76,1.22,1.23,green)
 b(-6.34,-5.45,1.4,1.88,1.26,.12,ink)
@@ -230,23 +245,31 @@ for(let i=0;i<8;i++)b(-7.21,-5.68+i*.071,1.53,.48,.055,.44,i%2?blue:ink)
 b(-7.09,-4.83,.73,.55,.23,.69,iv)
 for(let i=0;i<3;i++)for(let j=0;j<3;j++)b(-7.25+i*.16,-4.69,.85+j*.19,.079,.055,.08,[red,kiwi,jet][(i+j)%3])
 cyl(-6.23,-5.52,2.265,.117,.32,white);b(-6.23,-5.52,2.58,.32,.071,.07,red)
+looseStart16=boxes.length;
 group("");for(let i=0;i<60;i++)b(-7.29+.39*Math.cos(i*.106),-4.27+.32*Math.sin(i*.106),.01,.061,.058,.04,jet)
+for(let box16 of boxes.slice(looseStart16))loose16.add(box16)
 cyl(-7.83,-5.28,0,.049,3.73,steel);b(-7.52,-5.28,3.68,.68,.085,.08,steel);cyl(-7.19,-5.28,3.41,.047,.29,steel);cyl(-7.19,-5.28,3.76,.12,.77,steel)
 group("工作椅");table(-6.27,-4.22,.77,.71,.76,0x767775);b(-6.27,-3.86,.75,.77,.06,.49,0x737678)
+looseStart16=boxes.length;
 group("");for(let x of [-8.36,-8.07]){for(let z of [.1,.49,.88])b(x,-4.8,z,.062,1.42,.14,card);for(let y of [-5.44,-4.8,-4.16])b(x,y,0,.07,.135,1.04,card)}
+for(let box16 of boxes.slice(looseStart16))loose16.add(box16)
 group("板材推車");cart(-5.57,-2.29,2.56,2.83,1.43);for(let z of [.3,1.46])layers(-5.57,-2.29,z,2.53,2.76,7,z<1?0x976547:0xcc925c,.035)
 group("矮桌");table(-8.28,-2.03,1.29,2.05,.37,iv)
 for(let i=0;i<3;i++){b(-8.72+i*.39,-1.28,.37,.26,.25,.05,i?red:steel);b(-8.72+i*.39,-1.28,.42,.19,.18,.01,jet)}
 pack(-7.97,-2.69,.37,.58,.45,.36);b(-8.62,-2.11,.38,.16,1.31,.07,steel)
+looseStart16=boxes.length;
 group("");b(-7.36,-.82,0,.58,.64,.76,iv);cyl(-7.36,-.82,.76,.117,.09,white)
+for(let box16 of boxes.slice(looseStart16))loose16.add(box16)
 
 group("");for(let o of boxes.slice(work59)){o[1]=o[1]*.86-.05;o[4]=o[4]*.86-.05}
 group("紙板堆");stack(-16.89,11.07,1.73,1.44,10,0x937657)
+looseStart16=boxes.length;
 group("");for(let x of [-14.28,-13.47])for(let j=0;j<4;j++)pack(x,16.56,.04+j*.6,.78,1.13,.58,[blue,kiwi,blue,kiwi][j])
 for(let i=0;i<8;i++)b(-16.63,9.35,1.23+.04*i,1.94,1.79,.034,iv)
 for(let k=0;k<3;k++)for(let i=0;i<2;i++)pack(-16.98+.81*i,4.82,1.73+k*.4,.79,1.04,.38,0x866143)
 for(let j=0;j<6;j++)b(-16.49,7.1,.21+j*.062,1.09,1.49,.058,card)
 b(-16.49,7.37,.59,1.05,.61,.03,0x98d2d7)
+for(let box16 of boxes.slice(looseStart16))loose16.add(box16)
 group("")
 for(let i=0;i<19;i++)b(12.27+i*.16,10.14+i%2*.035,.03,.161,.046,4.4,i%7===2?0xcbd7e7:i%2?0x354f83:0x43669a)
 group("入口木箱");pallet(14.55,11.62,1.92,1.95,true)
@@ -335,6 +358,7 @@ for(let j=0;j<16;j++)b(23.94+j*.186,20.89,.01,.19,.08,3.91,j%2?0x2c4577:0x304f86
 b(25.31,20.8,3.99,3.16,.11,.12,steel)
 const hallEnd=boxes.length
 for(let y of [11.3,16.43])b(19.53,y,.011,4.96,.061,.012,yellow)
+looseStart16=boxes.length;
 b(20.22,17.27,.02,2.4,1.25,3.19,0xd4d9d6)
 for(let x of [19.66,20.8]){
  b(x,16.62,.19,1.09,.069,2.49,0x566a6d);b(x,16.576,.29,.99,.04,2.29,0x819699);b(x+(x<20?.43:-.43),16.51,1.06,.049,.105,.64,iv)}
@@ -343,7 +367,9 @@ cart(18.04,17.16,1.52,1.1,1.33);pack(18.04,17.16,.27,1.26,.95,.58,iv)
 for(let i=0;i<4;i++)b(18.05,17.16,1.35+.07*i,1.4,1,.068,i%2?white:0x328155)
 b(17.95,15.94,.01,.94,.8,.89,white)
 for(let i=0;i<9;i++)b(17.95,15.53,.15+i*.067,.72,.023,.039,ink)
+for(let box16 of boxes.slice(looseStart16))loose16.add(box16)
 b(19.48,10.15,1.42,.45,.17,.54,steel);b(19.48,10.24,1.65,.25,.04,.14,blue)
+looseStart16=boxes.length;
 for(let x of [20.8,21.8])pack(x,10.68,.03,.92,.98,.91)
 for(let y of [14.93,17.55,19.78]){
  pallet(28.22,y,2.02,2.01)
@@ -353,6 +379,7 @@ for(let y of [14.93,17.55]){
  for(let k of [-.48,.48])b(27.89,y+k,.06,2.42,.18,.095,0xf8a616)
  b(26.91,y,.12,.49,1.27,.27,0xffad15)
  cyl(26.78,y,.39,.054,1.12,ink);b(26.78,y,1.5,.11,.78,.105,ink)}
+for(let box16 of boxes.slice(looseStart16))loose16.add(box16)
 b(29.66,12.82,1.28,.29,.56,.85,iv);cyl(29.46,12.82,1.65,.093,.14,red)
 
 
@@ -373,13 +400,13 @@ const cams=[[0,0,0,0,0],[-.53,-1.53,2.32,.093,.085],[-1.12,6.52,2.17,1.19,.065],
 const $=id=>document.getElementById(id),cv=$('screen'),ctx=cv.getContext('2d'),pi=Math.PI,clamp=(x,l,h)=>Math.max(l,Math.min(h,x)),round=n=>Math.round(n*1000)/1000,fmt=v=>round(v*.6),len=p=>p.slice(1).reduce((u,q,i)=>u+Math.hypot(...q.map((v,k)=>v-p[i][k])),0)
 const refs=groups.map((_,i)=>i?boxes.filter(r=>r[7]===i):[]),bounds=r=>[0,1,2].map(i=>Math.min(...r.map(x=>x[i]))).concat([3,4,5].map(i=>Math.max(...r.map(x=>x[i]))))
 const initial=refs.slice(1).map((r,i)=>{let [x,y,z,X,Y,T]=bounds(r);return {name:groups[i+1],ref:i+1,x:(X+x)/2,y:(Y+y)/2,w:X-x,d:Y-y,h:T,rot:0}})
-const base=boxes.slice(0,measureStart).filter(t=>!t[7]),ceil=boxes.slice(limit),fabric=boxes.slice(curtainStart,curtainEnd),fixed=base.filter(t=>!fabric.includes(t)),wallSet=new Set(boxes.slice(walls,measureStart))
+const base=boxes.slice(0,measureStart).filter(t=>!t[7]),ceil=boxes.slice(limit),fabric=boxes.slice(curtainStart,curtainEnd),fixed=base.filter(t=>!fabric.includes(t)),wallSet=new Set(boxes.slice(walls,hallStart))
 const hallCut=new Set(boxes.slice(hallWalls,hallEnd));let state={power13:true,version:1,obj:structuredClone(initial),open:true,assets:{}},backups=[],sel=-1,task='',pending,scale,ox=-1,oy=5.5,camera=cams[8].slice(),dirty=true,content=[],obstacles=[],meshes=[],timer,keys={},drag,photoScale=1,conflict=false
 const tones=[0x008bcb,0xdf6014,0x00a17d,0x9454c3,0xd33142],kinds=['壓縮空氣','電力','給水','排氣','消防'],catalog=[['CNC 加工機',180,150,210],['繞線機',110,80,155],['空壓機',140,75,115],['工作桌',150,75,85],['置物架',120,60,190],['配電櫃',80,45,200],['輸送帶',240,60,85],['自訂機台',120,100,140]]
 function msg(t){clearTimeout(timer);$('notice').textContent=t;$('notice').hidden=false;timer=setTimeout(()=>$('notice').hidden=true,3200)}
 function snap(){backups.push(JSON.stringify({...state,assets:undefined}));if(backups.length>40)backups.shift()}
-function used(){return {...state,assets:Object.fromEntries(state.obj.filter(o=>o.file).map(o=>[o.file,state.assets[o.file]]))}}
-function persist(){try{localStorage.setItem('rdplantP1eval15',JSON.stringify(used()));$('save').textContent='已暫存於本機'}catch{$('save').textContent='請用檔案匯出備份'}}
+function used(){return {...state,scenario:names16[stage],assets:Object.fromEntries(state.obj.filter(o=>o.file).map(o=>[o.file,state.assets[o.file]]))}}
+function persist(){if(stage!==3)return;try{localStorage.setItem('rdplantP1eval16',JSON.stringify(used()));$('save').textContent='已暫存於本機'}catch{$('save').textContent='請用檔案匯出備份'}}
 function commit(){persist();rebuild()}
 const rot=(o,x,y)=>[[x,y],[-y,x],[-x,-y],[y,-x]][o.rot]
 function machine(o){
@@ -406,7 +433,7 @@ function boxOf(o){let u=o.rot%2?o.d:o.w,v=o.rot%2?o.w:o.d;return [o.x-u/2,o.y-v/
 function inside(x,y){return (x>=16&&x<=30&&y>=10&&y<=18)||(x>=23&&x<=30&&y>=6&&y<=21)||x>=-18&&x<=16&&y>=-7&&y<=18&&(x<=5||y>=10)}
 function clash(o,self=sel+1){let [x,y,z,X,Y,T]=boxOf(o);return T>4.45||!inside(x,y)||!inside(X,y)||!inside(X,Y)||!inside(x,Y)||obstacles.some(r=>r[7]!==self&&r[0]<X-.02&&r[3]>x+.02&&r[1]<Y-.02&&r[4]>y+.02&&r[2]<T&&r[5]>.06)}
 function rebuild(){
- content=fixed.slice();meshes=[]
+ content=state.cleared?fixed.filter(t=>!loose16.has(t)):fixed.slice();meshes=[]
  for(let r of fabric){if(!state.open)content.push(r);else{let [x,y,z,X,Y,T,c]=r,l=x< -1.2?-5:4.86;content.push([l+(x-l)*.76,y,z,l+(X-l)*.76,Y,T,c,0])}}
  state.obj.forEach((o,i)=>{
  let id=i+1
@@ -443,7 +470,11 @@ function draw(){
  for(let i=2;i<p.length;i++)tri(p[0],p[i-1],p[i],c)}
  function render(t){
  let [x,y,z,X,Y,T,c,id]=t;pick=id
- if(!fp&&hallCut.has(t)){if(z>.31)return;T=Math.min(.3,T)}else if(!fp&&wallSet.has(t)&&((y>17.8&&C<0)||(x>15.7&&S>0)||(y<10&&C>0))){if(z>.3)return;T=.28}
+ if(!fp&&(top||cut17)&&(hallCut.has(t)||wallSet.has(t)||shellSet17.has(t))){
+ let near=hallCut.has(t)?((y<6.2&&Y<6.2&&C>0)||(y>20.6&&C<0)||(x>29.3&&S>0)||(x>16.1&&X<23.1&&Y<10.1&&C>0)||(x>16.1&&X<23.1&&y>17.9&&C<0)||(Math.abs(x-23)<.1&&Y<=10&&S<0)):
+ wallSet.has(t)?((y>17.8&&C<0)||(y<10&&C>0)):((y< -7&&C>0)||(x>=4.98&&X<5.06&&S>0)||(y>=17.99&&C<0)||(x<=-18&&S<0))
+ if((top&&hallCut.has(t))||near){if(z>.31)return;T=Math.min(T,.3)}
+ }
  if(fp&&((M>0?X:x)-cx)*M+((L>0?Y:y)-cy)*L< -3)return
  let p=[pt(x,y,T),pt(X,y,T),pt(X,Y,T),pt(x,Y,T),pt(x,y,z),pt(X,y,z),pt(X,Y,z),pt(x,Y,z)]
  function face(i,j,k,l,v){poly([p[i],p[j],p[k],p[l]],rgb(c,v))}
@@ -453,7 +484,7 @@ function draw(){
  if(fp?cx>X:S>0)face(1,2,6,5,.76);else if(!fp||cx<x)face(0,3,7,4,.91)
  if(fp?cy<y:C>0)face(0,1,5,4,.86);else if(!fp||cy>Y)face(3,2,6,7,.78)
  }
- content.forEach(render);if(fp)ceil.forEach(render)
+ content.forEach(render);if(fp)ceil.forEach(render);else for(let j=shell17;j<ceil.length;j++)render(ceil[j])
  for(let [id,o]of meshes){pick=id;let arr=state.assets[o.file]
  for(let i=0;i<arr.length;i+=9){let q=[]
  for(let j=i;j<i+9;j+=3){let [x,y]=rot(o,arr[j]*o.w,arr[j+1]*o.d);q.push([x+o.x,y+o.y,arr[j+2]*o.h])}
@@ -494,14 +525,15 @@ function draw(){
  {
  let ratio=W/cv.clientWidth,sz=ratio*Math.min(1.15,Math.max(.93,cv.clientWidth/670))
  ctx.save();ctx.font='bold '+(15*sz)+'px "Noto Sans CJK TC",sans-serif';ctx.textBaseline='middle';ctx.textAlign='center'
- for(let [X,Y,T,label,c,side] of [[25.335,20.839,2.54,'貨梯','#c21e32',1],[-7.19,-4.5908,3.8,'抽風口','#1451c4',-1]]){
+ let taken16=[];for(let [X,Y,T,label,c,side] of [[-15.85,17.72,2.05,'無塵室物料貨梯','#c21e32',1],[-5.5,17.857,2.45,'AOI 更衣室','#1451c4',-1],[25.335,20.839,2.54,'貨梯','#c21e32',1],[-7.19,-4.5908,3.8,'抽風口','#1451c4',-1]]){
  let [x,y,dep]=pt(X,Y,T)
  if(fp){if(dep<.1)continue;x=x/dep+W/2;y=y/dep+H/2}
  if(x<0||x>=W||y<0||y>=H)continue
  if(fp&&Z[Math.floor(y)*W+Math.floor(x)]>1/Math.max(.01,dep-.25))continue
  let w=ctx.measureText(label).width+19*sz,h=28*sz
  let u=clamp(x+side*(fp?56:36)*sz,w/2+4,W-w/2-4),v=clamp(y+(y<90*ratio?1:-1)*(fp?48:31)*sz,h/2+3,H-h/2-3)
- ctx.fillStyle=c;ctx.strokeStyle=c;ctx.lineWidth=2.3*sz
+ if(!fp&&label.startsWith("AOI")&&cv.clientWidth<600){u=clamp(x+48*sz,w/2+3,W-w/2-3);v=clamp(y-61*sz,h/2+3,H-h/2-3)}for(let t=0;t<7&&taken16.some(([U,V,B])=>Math.abs(u-U)<(w+B)/2+3&&Math.abs(v-V)<h+4);t++)v+=y>H*.72?-h-5:h+5
+ taken16.push([u,v,w]);ctx.fillStyle=c;ctx.strokeStyle=c;ctx.lineWidth=2.3*sz
  ctx.beginPath();ctx.moveTo(x,y);ctx.lineTo(u,v);ctx.stroke();ctx.beginPath();ctx.arc(x,y,4.5*sz,0,2*pi);ctx.fill()
  ctx.strokeStyle='#fff';ctx.lineWidth=1.5*sz;ctx.stroke()
  ctx.beginPath();ctx.roundRect(u-w/2,v-h/2,w,h,7*sz);ctx.fill();ctx.stroke();ctx.fillStyle='white';ctx.fillText(label,u,v+sz)
@@ -510,14 +542,14 @@ function draw(){
  }
 
 }
-ceil.push([-18,-7.04,0,5,-6.99,4.55,0xe8e3d7,0],[4.99,-7,0,5.05,10,4.55,0xe6e2dc,0],[-18,17.99,0,-7,18.05,4.55,0xe6e2dc,0],[-18.08,11,0,-18,18,4.55,0xe6e2dc,0])
+const shell17=ceil.length;ceil.push([-18,-7.04,0,5,-6.99,4.55,0xe8e3d7,0],[4.99,-7,0,5.05,10,4.55,0xe6e2dc,0],[-18,17.99,0,-7,18.05,4.55,0xe6e2dc,0],[-18.08,11,0,-18,18,4.55,0xe6e2dc,0])
 
 let tip='',draft,step=.25
 const esc=s=>String(s).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('"','&quot;'),field=(title,id,value,type='number')=>'<label>'+title+'<input id="'+id+'" type="'+type+'" value="'+esc(value)+'" step="any"></label>',row=(...s)=>'<div class="row">'+s.join('')+'</div>',btn=(id,text,cl='')=>'<button class="'+cl+'" id="'+id+'">'+text+'</button>',num=id=>Number($(id).value)
 function show(title,body){$('title').textContent=title;$('form').innerHTML=body;$('panel').hidden=false}
 function hide(){$('panel').hidden=true}
 function hint(){
- $('hint').textContent=tip||(mode==='walk'?'拖曳轉頭 · 方向鍵移動 · WASD':mode==='plan'?'輕點編輯 · 拖動物件 · 拖空白平移':'拖曳旋轉 · 雙指縮放 · 點物件編輯')
+ $('hint').textContent=tip||(pan16?'平移中 · 拖動畫面，再按平移可退出':mode==='walk'?'拖曳轉頭 · 方向鍵移動 · WASD':mode==='plan'?'拖空白平移 · 雙指縮放':'單指旋轉 · 雙指平移或縮放')
  $('tag').textContent='1 格 60 cm  ·  吸附 '+Math.round(step*60)+' cm'
 }
 function cancel(){
@@ -525,11 +557,11 @@ function cancel(){
  task='';tip='';pending=null;hide();$('bar').hidden=true;hint();rebuild()
 }
 function resetView(){
- zoom=1;ox=6;oy=7;a=mode==='plan'?pi:3.48;e=mode==='plan'?pi/2:.87;photoScale=1
+ cut17=false;$('walls17').textContent='剖視';zoom=1;ox=6;oy=7;a=mode==='plan'?pi:-.31;e=mode==='plan'?pi/2:.93;photoScale=1
  if(mode==='walk')go(15);dirty=true
 }
 function change(m){
- cancel();mode=m;sel=-1;keys={};drag=null
+ cancel();mode=m;pan16=false;ui16();sel=-1;keys={};drag=null
  for(let k of ['walk','plan','orbit'])$(k).className=k===m?'sel':''
  $('pad').hidden=$('spot').hidden=m!=='walk';$('tag').hidden=m==='walk'
  resetView();resize();hint();rebuild()
@@ -550,7 +582,7 @@ function place(o){
  if(mode!=='plan')change('plan');else cancel()
  pending=o;task='place';tip='點選地面放置「'+o.name+'」';sel=-1;hint();rebuild()
 }
-$('add').onclick=()=>{
+$('add').onclick=()=>{switch16(3);
  cancel();show('新增機台',catalog.map(([n,w,d,h],i)=>'<button id="t'+i+'" style="width:100%;margin-top:5px;text-align:left">'+n+'　<small>'+[w,d,h].join(' × ')+' cm</small></button>').join('')+'<hr>'+btn('import','匯入 STL 機台','primary')+'<p>預設寬 × 深 × 高均可改。STL 以 mm、Z 軸朝上讀入，上限 50,000 個三角面。</p>')
  catalog.forEach(([name,w,d,h],type)=>$('t'+type).onclick=()=>place({name,type,w:w/60,d:d/60,h:h/60,rot:0}))
  $('import').onclick=()=>$('stl').click()
@@ -572,6 +604,7 @@ $('stl').onchange=async ev=>{
  state.assets[id]=arr;place({file:id,name:file.name.slice(0,-4),rot:0,w:w/600,d:d/600,h:h/600})}catch{msg('請用有厚度的有效 STL，最多 5 萬面、18 MB')}
 }
 function focus(i){
+ if(stage!==3){if(mode!=='plan')change('plan');let o=state.obj[i];if(!o)return;show(o.name,'<p>'+names16[stage]+'</p><p>'+[o.w,o.d,o.h].map(x=>round(x*60)).join(' × ')+' cm</p>'+btn('go16','前往馬達產線規劃','primary'));$('go16').onclick=()=>switch16(3);return}
  let o=state.obj[i];if(!o)return
  if(mode!=='plan')change('plan');sel=i;rebuild()
  let head=field('名稱','nm',o.name,'text')
@@ -594,7 +627,7 @@ function focus(i){
 }
 const validPipe=t=>Number.isInteger(t.kind)&&t.kind>=0&&t.kind<5&&t.dia>=5&&t.dia<=600&&t.path.length>=2&&t.path.every(([x,y,z],i)=>inside(x,y)&&z>=0&&z<=4.5&&(!i||[x,y,z].filter((v,k)=>Math.abs(v-t.path[i-1][k])>.0001).length===1))
 function pipeHint(){tip=draft.path.length?'點下一處自動直角轉彎 · '+fmt(len(draft.path))+' m':'點地面設定管線起點';hint()}
-$('line').onclick=()=>{
+$('line').onclick=()=>{switch16(3);
  if(mode!=='plan')change('plan');else cancel()
  show('新增管線','<label>系統<select id="kind">'+kinds.map((s,i)=>'<option value="'+i+'">'+s+'</option>').join('')+'</select></label>'+row(field('離地高度 cm','ht',240),field('外徑 mm','dia',50))+'<p>點起點和轉折點，先沿 X 再沿 Y。改高度後按「升降」可加垂直段。</p>'+btn('start','開始繪製','primary'))
  $('start').onclick=()=>{
@@ -608,8 +641,8 @@ $('items').onclick=()=>{
  cancel();show('設備與管線','<p>點項目定位並編輯。長度依中心線計算。</p>'+kinds.map((n,i)=>'<div style="color:#'+tones[i].toString(16).padStart(6,'0')+'">'+n+'　'+fmt(state.obj.filter(t=>t.kind===i).reduce((v,t)=>v+len(t.path),0))+' m</div>').join('')+'<hr><div id="list">'+state.obj.map((o,i)=>'<button id="it'+i+'">'+(i+1)+'　'+esc(o.name)+'</button>').reverse().join('')+'</div>')
  state.obj.forEach((o,i)=>$('it'+i).onclick=()=>{focus(i);zoom=2.1;ox=o.path?o.path[0][0]:o.x;oy=o.path?o.path[0][1]:o.y;dirty=true})
 }
-function demo(){
- snap();state.open=true;state.obj=structuredClone(initial)
+function demo(){switch16(3);
+ snap();state.cleared=true;state.open=true;state.obj=fresh16(3).obj
  for(let [type,x,y] of [[1,2.25,-5.7],[2,-1.95,-5.7],[5,4.2,-5.2]]){
  let [name,w,d,h]=catalog[type];state.obj.push({name,type,x,y,w:w/60,d:d/60,h:h/60,rot:0})}
  state.obj.push({name:'示範氣管',path:[[-1.95,-5.7,1.92],[-1.95,-5.7,3.85],[2.25,-5.7,3.85],[2.25,-5.7,2.57]],kind:0,dia:65},{name:'示範電力管',kind:1,dia:55,path:[[4.2,-5.2,3.33],[4.2,-5.2,4.18],[-2.16,-5.2,4.18],[-2.16,-5.2,1.92]]})
@@ -617,20 +650,20 @@ function demo(){
 }
 function download(blob,n){let l=document.createElement('a');l.download=n;l.href=URL.createObjectURL(blob);l.click();setTimeout(()=>URL.revokeObjectURL(l.href),30000)}
 $('files').onclick=()=>{
- cancel();show('一廠移置方案管理',row(btn('export','匯出方案 JSON','primary'),btn('read','載入方案'))+row(btn('shot','儲存畫面 PNG'),btn('csv','設備管線 CSV'))+'<p>本機暫存只保留最後一版。跨裝置或修改前請先匯出 JSON，內含匯入的 STL 幾何資料。</p><hr>'+row(btn('demo','示範方案'),btn('restore','還原初始配置','bad')))
+ cancel();show('一廠移置方案管理',row(btn('export','匯出方案 JSON','primary'),btn('read','載入方案'))+row(btn('shot','儲存畫面 PNG'),btn('csv','設備管線 CSV'))+'<p>匯出目前場景。載入與本機暫存只作用於第三場景。跨裝置或修改前請先匯出 JSON，內含匯入的 STL 幾何資料。</p><hr>'+row(btn('demo','示範方案'),btn('restore','重設產線草稿','bad')))
  $('export').onclick=()=>download(new Blob([JSON.stringify(used())],{type:'application/json'}),'旭翔一廠V15方案_'+Date.now()+'.json')
  $('read').onclick=()=>$('load').click()
  $('shot').onclick=()=>{draw();cv.toBlob(b=>download(b,'旭翔一廠.png'))}
  $('csv').onclick=()=>download(new Blob(['\ufeff名稱,寬cm,深cm,高cm,中心Xcm,中心Ycm,轉角,外徑mm,長度m,管線XYZ節點cm\r\n'+state.obj.map(o=>['"'+o.name.replace(/^[=+@-]/,"'").replaceAll('"','""')+'"',...(o.path?['','','','','','',o.dia,fmt(len(o.path)),o.path.map(([x,y,z])=>[16-x,y+7,z].map(n=>round(n*60)).join('/')).join(';')]:[o.w,o.d,o.h,16-o.x,o.y+7].map(n=>round(n*60)).concat(o.rot*90))].join(',')).join('\r\n')],{type:'text/csv'}),'旭翔一廠.csv')
  $('demo').onclick=()=>{if(confirm('切換至機台配管示範？按復原可回上一版。'))demo()}
- $('restore').onclick=()=>{if(confirm('還原初始配置？可按復原回到上一版。')){snap();state.obj=structuredClone(initial);state.open=true;change('orbit');commit()}}
+ $('restore').onclick=()=>{if(confirm('重設第三場景為清空待配置？可按復原回到上一版。')){switch16(3);snap();state.cleared=true;state.obj=fresh16(3).obj;state.open=true;change('orbit');commit()}}
 }
 function valid(t){
  return t.version===1&&typeof t.open==='boolean'&&t.assets&&Array.isArray(t.obj)&&t.obj.length<2000&&t.obj.every(o=>typeof o.name==='string'&&(o.path?Array.isArray(o.path)&&o.path.every(p=>p.length===3&&p.every(Number.isFinite))&&validPipe(o):[o.x,o.y,o.w,o.d,o.h].every(n=>Number.isFinite(n)&&Math.abs(n)<10000)&&Math.min(o.w,o.d,o.h)>0&&[0,1,2,3].includes(o.rot)&&(o.ref?Number.isInteger(o.ref)&&initial[o.ref-1]:o.file?Array.isArray(t.assets[o.file])&&t.assets[o.file].length%9===0&&t.assets[o.file].every(Number.isFinite):Number.isInteger(o.type)&&catalog[o.type])))
 }
-$('load').onchange=async ev=>{let file=ev.target.files[0];if(!file)return;ev.target.value='';try{let t=JSON.parse(await file.text());if(!valid(t))throw Error();if(!confirm('載入方案會取代目前配置，繼續嗎？'))return;state=migrate13(t);backups=[];change('orbit');commit();msg('已載入方案')}catch{msg('無法載入，請選擇本程式匯出的 JSON')}}
+$('load').onchange=async ev=>{let file=ev.target.files[0];if(!file)return;ev.target.value='';try{let t=JSON.parse(await file.text());if(!valid(t))throw Error();if(!confirm('載入方案會取代第三場景的規劃草稿，繼續嗎？'))return;switch16(3);state=migrate13(t);backups=[];change('orbit');commit();msg('已載入方案')}catch{msg('無法載入，請選擇本程式匯出的 JSON')}}
 $('help').onclick=()=>{
- cancel();show('操作與設定','<p>總覽拖曳旋轉，平面拖空白平移。雙指或滾輪縮放，點物件編輯。走動時按住方向鈕或 WASD，拖曳轉頭。平面可指定走動起點。</p>'+row(btn('orig','選走動起點'),btn('curtain',state.open?'關上遮簾':'拉開遮簾'))+'<label>平面吸附間距<select id="step">'+[5,15,30,60].map(n=>'<option '+(n===step*60?'selected':'')+'>'+n+'</option>').join('')+'</select>公分</label><p>以 V1.5 現況模型為基準，紅線段 14 格＝8.4 m。位置、高度為估值。重疊提醒僅檢查選取設備外框，管線未做碰撞、消防或工程規範檢核。</p>')
+ cancel();show('操作與設定','<p>前兩個場景供對照。新增機台或管線會切換到第三場景。總覽預設顯示完整牆面，按「剖視」降低近側外牆，按「全牆」復原。總覽單指旋轉，雙指平移與縮放，或按「平移」後單指拖曳。雙指或滾輪縮放，點物件編輯。走動時按住方向鈕或 WASD，拖曳轉頭。平面可指定走動起點。</p>'+row(btn('orig','選走動起點'),btn('curtain',state.open?'關上遮簾':'拉開遮簾'))+'<label>平面吸附間距<select id="step">'+[5,15,30,60].map(n=>'<option '+(n===step*60?'selected':'')+'>'+n+'</option>').join('')+'</select>公分</label><p>以 V1.7 現況模型為基準，紅線段 14 格＝8.4 m。位置、高度為估值。重疊提醒僅檢查選取設備外框，管線未做碰撞、消防或工程規範檢核。</p>')
  $('step').onchange=()=>{step=num('step')/60;hint()}
  $('curtain').onclick=()=>{snap();state.open=!state.open;commit();hide()}
  $('orig').onclick=()=>{change('plan');task='spawn';tip='點空白地面進入走動';hint();rebuild()}
@@ -656,19 +689,20 @@ cv.onpointerdown=ev=>{
  if(pointers.size>1){if(drag?.moving)commit();drag=null;return}
  let id=hits[Math.floor(v)*W+Math.floor(u)]||0
  if(mode==='plan'&&!task)state.obj.forEach((o,i)=>{if(o.path){let [x,y]=world(u,v);if(o.path.some(([l,m],j)=>{let [r,s]=o.path[j-1]||[l,m];return Math.hypot(x-clamp(x,Math.min(r,l),Math.max(r,l)),y-clamp(y,Math.min(s,m),Math.max(s,m)))*scale<9*W/cv.clientWidth}))id=i+1}})
- drag={u,v,id,ox,oy,a,e,cam:camera.slice(),start:world(u,v),obj:state.obj[id-1]?{...state.obj[id-1]}:null}
+ drag={pan:pan16||ev.button===2||ev.shiftKey,u,v,id,ox,oy,a,e,cam:camera.slice(),start:world(u,v),obj:state.obj[id-1]?{...state.obj[id-1]}:null}
 }
 cv.onpointermove=ev=>{
  if(!pointers.has(ev.pointerId))return
  let [u,v]=coords(ev)
- if(pointers.size>1){let d=dist();pointers.set(ev.pointerId,[u,v]);mag(dist()/d);return}
+ if(pointers.size>1){pinch16(u,v,ev.pointerId);return}
  pointers.set(ev.pointerId,[u,v]);if(!drag)return
  let t=drag,l=u-t.u,m=v-t.v
  if(!t.moved&&Math.hypot(l,m)<5*W/cv.clientWidth)return
  t.moved=true
  if(mode==='walk'){camera[3]=t.cam[3]-l/W*2.3;camera[4]=clamp(t.cam[4]-m/H*1.9,-1.34,1.34)}
+ else if(t.pan){let [dx,dy]=panDelta(l,m);ox=t.ox+dx;oy=t.oy+dy}
  else if(mode==='orbit'){a=t.a+l/W*4;e=clamp(t.e+m/H*2,.12,1.56)}
- else if(!task&&t.obj&&!t.obj.path){
+ else if(stage===3&&!task&&t.obj&&!t.obj.path){
  let [x,y]=world(u,v).map((q,k)=>Math.round((q-t.start[k]+(k?t.obj.y:t.obj.x))/step)*step)
  if(inside(x,y)){if(!t.moving){hide();snap();t.moving=true;sel=t.id-1}Object.assign(state.obj[sel],{x,y});rebuild()}
  }else{ox=t.ox+l/scale;oy=t.oy-m/scale}
@@ -733,7 +767,7 @@ function review(){
  const {rows,meters,added,moved,removed,alerts,area}=comparePlan()
  const stats=[['新增物件',added],['調整物件',moved],['移出物件',removed],['外框待查',alerts]]
  const lines=meters.map((v,i)=>[kinds[i],fmt(v)+' m'])
- show('一廠移置評估', '<p>比較 V1.5 現況模型與目前方案</p>'+row(btn('sample','查看示範'),btn('report','匯出評估 CSV','primary'))+
+ show('一廠移置評估', '<p>比較 2026.12.23 現況與目前場景</p>'+row(btn('sample','查看示範'),btn('report','匯出評估 CSV','primary'))+
  '<div class="metrics">'+stats.map(([n,v])=>'<div>'+n+'<strong>'+v+'</strong></div>').join('')+'</div>'+
  '<p>可編輯物件占地合計 '+round(area)+' m²<br>按外框加總，重疊處重複計入。</p><b>規劃管線長度</b><p>'+lines.map(l=>l.join('　')).join('<br>')+'</p>'+
  '<b>變更明細</b><p>只檢查新增及調整物件的外框。管線碰撞、通道淨寬及現場尺寸仍須另行確認。</p>'+
@@ -742,7 +776,7 @@ function review(){
  $('sample').onclick=()=>{if(confirm('以示範配置取代目前方案？可按復原返回。')){demo();review()}}
  rows.forEach((r,j)=>{if(r[7]>=0)$('diff'+j).onclick=()=>{let i=r[7],o=state.obj[i];focus(i);zoom=2.4;ox=o.path?o.path[0][0]:o.x;oy=o.path?o.path[0][1]:o.y;dirty=true}})
  $('report').onclick=()=>{
- const data=[['旭翔產線移置一廠評估版',new Date().toLocaleDateString('zh-TW')],['比較基準','V1.5 現況模型，位置與尺寸為估值'],...stats,['外框占地加總 m²（含重疊）',round(area)],...lines,[],['異動','名稱','原中心 X / Y (cm) / 角度','新中心 X / Y (cm) / 角度或管別','寬深高 cm 或管徑','中心位移或管長','初篩'],...rows.map(r=>r.slice(0,7)),[],['外框僅初篩變更物件，管線及現場淨距待驗證。']]
+ const data=[['旭翔產線移置一廠評估版',new Date().toLocaleDateString('zh-TW')],['比較基準','V1.7 現況模型，位置與尺寸為估值'],...stats,['外框占地加總 m²（含重疊）',round(area)],...lines,[],['異動','名稱','原中心 X / Y (cm) / 角度','新中心 X / Y (cm) / 角度或管別','寬深高 cm 或管徑','中心位移或管長','初篩'],...rows.map(r=>r.slice(0,7)),[],['外框僅初篩變更物件，管線及現場淨距待驗證。']]
  const csv=data.map(r=>r.map(x=>'"'+String(x).replace(/^\s*[=+@-]/,"'$&").replaceAll('"','""')+'"').join(',')).join('\r\n')
  download(new Blob(['\ufeff',csv],{type:'text/csv;charset=utf-8'}),'旭翔產線移置一廠評估_'+Date.now()+'.csv')
  }
@@ -766,7 +800,7 @@ const route14=[
 [0,'外側走道・貨梯',25.24,11.1,0],[4,'捲門與拖板車',25.04,14.51,1.51],[6,'另一道捲門',25.3,11.81,2.06],[12,'白色前室入口',25.93,14,-1.57],[15,'前室・雙門櫃',21.82,13.75,-1.03],[19,'一廠雙扇門',19.68,14,-1.57],[26,'進入長廊',15.82,14,-1.57],[31,'廠內物料區',12.57,14,-1.57],[0,'由廠內往外走',12.5,14,1.57]]
 const first14=cams.length
 for(let [t,n,x,y,d]of route14)cams.push([x,y,2.64,d,.13])
-cams[62]=[25.24,16.55,2.64,0,.09];cams[63]=[-11.15,2.08,2.64,2.78,-.095];
+cams[64]=[-15.55,14.1,2.64,-.08,.22];cams[65]=[-5.5,13.6,2.64,0,.16];cams[62]=[25.24,16.55,2.64,0,.09];cams[63]=[-11.15,2.08,2.64,2.78,-.095];
 function visit14(i){change('walk');go(first14+i)}
 const movie14=$('movie14'),box14=$('box14')
 function outside14(){
@@ -789,8 +823,42 @@ $('exit14').onclick=outside14
 $('dismiss14').onclick=()=>{box14.close();outside14()}
 box14.onclose=()=>movie14.pause()
 $('jump14').onclick=()=>{let t=movie14.currentTime;box14.close();visit14(route14.slice(0,8).reduce((j,r,i)=>r[0]<=t?i:j,0))}
+const shellSet17=new Set(ceil.slice(shell17));let cut17=false
+$('walls17').onclick=()=>{cut17=!cut17;$('walls17').textContent=cut17?'全牆':'剖視';dirty=true;msg(cut17?'近側外牆已降低，按「全牆」恢復':'已顯示完整牆面')}
+let stage=1,pan16=false,plan16=null,undo16=[]
+const names16=['','2026.12.23 物料堆放情況','物料、架子與機台清空','旭翔馬達產線待配置']
+function fresh16(n){return {version:1,power13:true,open:true,obj:structuredClone(n===1?initial:initial.slice(panelStart-1)),assets:{},cleared:n!==1}}
+function ui16(){
+ for(let n of [1,2,3])$('s16'+n).className=n===stage?'selected16':''
+ $('walls17').hidden=mode!=='orbit';$('pan16').hidden=mode==='walk';$('pan16').className=pan16?'sel':''
+ $('pan16').textContent=pan16?'平移中':'平移'
+ $('save').textContent=stage===3?'規劃草稿':'對照模式'
+}
+function switch16(n){
+ if(n===stage)return
+ cancel();if(stage===3){plan16=state;undo16=backups;persist()}
+ stage=n;state=n===3?(plan16||fresh16(3)):fresh16(n);backups=n===3?undo16:[]
+ sel=-1;keys={};drag=null;pointers.clear();ui16();hint();rebuild()
+ if(mode==='walk'&&!clearAt(...camera)){cams[66]=camera.slice();go(66)}
+ if(n===3)persist()
+}
+for(let n of [1,2,3])$('s16'+n).onclick=()=>switch16(n)
+$('pan16').onclick=()=>{pan16=!pan16;ui16();hint()}
+function panDelta(l,m){
+ let c=Math.cos(a),s=Math.sin(a),d=m/Math.sin(e)
+ return [-(c*l+s*d)/scale,(-s*l+c*d)/scale]
+}
+function pinch16(u,v,id){
+ let center=()=>{let [p,q]=[...pointers.values()];return [(p[0]+q[0])/2,(p[1]+q[1])/2]}
+ let [x,y]=center(),d=dist(),z=zoom;pointers.set(id,[u,v]);let [X,Y]=center()
+ mag(dist()/d)
+ if(mode!=='walk'){
+ let [dx,dy]=panDelta((X-W/2)*z/zoom-(x-W/2),(Y-H/2)*z/zoom-(y-H/2))
+ ox+=dx;oy+=dy
+ }
+}
 window.onresize=resize
-try{let t=JSON.parse(localStorage.getItem('rdplantP1eval15'));if(t&&valid(t))state=migrate13(t)}catch{}
-change('orbit');persist();requestAnimationFrame(tick)
+try{let t=JSON.parse(localStorage.getItem('rdplantP1eval16'));if(t&&valid(t))plan16=migrate13(t)}catch{}
+state=fresh16(1);change('orbit');requestAnimationFrame(tick)
 
 </script></body></html>
